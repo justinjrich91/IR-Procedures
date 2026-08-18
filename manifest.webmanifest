@@ -1,0 +1,10 @@
+{
+  "name": "IR Procedure Prep",
+  "short_name": "IR Prep",
+  "description": "Equipment-first interventional radiology procedure preparation reference.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#071017",
+  "theme_color": "#0b1720"
+}

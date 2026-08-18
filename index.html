@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b1720" />
+  <meta name="description" content="Fast IR procedure equipment-prep reference derived from the supplied Procedures document." />
+  <title>IR Procedure Prep</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">IR</div>
+        <div>
+          <div class="brand-title">Procedure Prep</div>
+          <div class="brand-subtitle">Equipment-first IR reference</div>
+        </div>
+      </div>
+      <div class="top-actions">
+        <button id="homeBtn" class="icon-btn" type="button" title="All procedures" aria-label="All procedures">⌂</button>
+        <button id="favouritesBtn" class="icon-btn" type="button" title="Favourites" aria-label="Show favourites">★</button>
+        <button id="aboutBtn" class="icon-btn" type="button" title="About this app" aria-label="About this app">i</button>
+      </div>
+    </header>
+
+    <section class="search-strip" aria-label="Search and filters">
+      <label class="search-box">
+        <span aria-hidden="true">⌕</span>
+        <input id="searchInput" type="search" autocomplete="off" placeholder="Search procedure, catheter, wire, sheath…" />
+        <button id="clearSearchBtn" type="button" class="clear-search" aria-label="Clear search">×</button>
+      </label>
+      <select id="categorySelect" class="category-select" aria-label="Filter by category">
+        <option value="all">All categories</option>
+      </select>
+    </section>
+
+    <main class="main-layout">
+      <aside class="sidebar" aria-label="Procedure categories">
+        <div class="sidebar-title">Categories</div>
+        <nav id="categoryNav" class="category-nav"></nav>
+        <div class="sidebar-foot">
+          <div><strong id="procedureCount">108</strong> catalogue procedures</div>
+          <div><span class="status-dot warning"></span> Source gaps are flagged</div>
+        </div>
+      </aside>
+
+      <section class="content" id="content" aria-live="polite">
+        <div id="listView" class="list-view">
+          <div class="list-head">
+            <div>
+              <div class="eyebrow">Procedure catalogue</div>
+              <h1 id="listTitle">All procedures</h1>
+            </div>
+            <div id="resultCount" class="result-count"></div>
+          </div>
+          <div id="procedureGrid" class="procedure-grid"></div>
+          <div id="emptyState" class="empty-state" hidden>
+            <div class="empty-icon">⌕</div>
+            <h2>No matches</h2>
+            <p>Try a procedure name, abbreviation, device, catheter, wire or sheath.</p>
+          </div>
+        </div>
+
+        <article id="detailView" class="detail-view" hidden></article>
+      </section>
+    </main>
+  </div>
+
+  <dialog id="aboutDialog" class="about-dialog">
+    <form method="dialog" class="about-card">
+      <button class="dialog-close" value="close" aria-label="Close">×</button>
+      <div class="eyebrow">About</div>
+      <h2>IR Procedure Prep</h2>
+      <p>This static app is generated from the supplied <em>Procedures</em> PDF. It preserves source wording, page numbers, blank source fields and numbering discrepancies rather than silently filling them in.</p>
+      <div id="auditSummary" class="audit-summary"></div>
+      <p class="medical-note"><strong>Clinical use:</strong> treat this as a local reference/checklist only. Confirm current local policy, device IFU, medication orders and supervising consultant preferences before a case.</p>
+      <button class="primary-btn" value="close">Close</button>
+    </form>
+  </dialog>
+
+  <script src="./data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

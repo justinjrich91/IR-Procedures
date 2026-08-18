@@ -1,0 +1,117 @@
+{
+  "tocProcedureCount": 108,
+  "proceduresWithSetup": 104,
+  "proceduresWithoutSetup": [
+    {
+      "code": "2.6",
+      "title": "PTC, BIOPSY AND INTERNAL-EXTERNAL BILIARY DRAIN – UNILATERAL (ALREADY ACCESSED)"
+    },
+    {
+      "code": "6.6",
+      "title": "ATO?"
+    },
+    {
+      "code": "7.7",
+      "title": "INTRAVASCULAR FOREIGN BODY RETREIVAL"
+    },
+    {
+      "code": "11.5",
+      "title": "THROMBIN INJECTION"
+    }
+  ],
+  "multiPageOrDuplicate": [
+    {
+      "code": "5.24",
+      "title": "EMBOLIZATION – GENICULATE ARTERY (GAE)",
+      "pages": [
+        79,
+        82
+      ]
+    },
+    {
+      "code": "6.4",
+      "title": "TRANSJUGULAR INTRAHEPATIC PORTOSYSTEMIC SHUNT (TIPS)",
+      "pages": [
+        87,
+        88
+      ]
+    }
+  ],
+  "numberingMismatches": [
+    {
+      "code": "6.7",
+      "title": "PORTAL VEIN EMBOLIZATION (PVE)",
+      "mismatches": [
+        {
+          "page": 90,
+          "bodyCode": "6.6"
+        }
+      ]
+    },
+    {
+      "code": "10.1",
+      "title": "DISCOGRAM",
+      "mismatches": [
+        {
+          "page": 120,
+          "bodyCode": "9.1"
+        }
+      ]
+    },
+    {
+      "code": "10.2",
+      "title": "VERTEBROPLASTY",
+      "mismatches": [
+        {
+          "page": 121,
+          "bodyCode": "9.2"
+        }
+      ]
+    },
+    {
+      "code": "11.1",
+      "title": "MWA / RFA ABLATION",
+      "mismatches": [
+        {
+          "page": 123,
+          "bodyCode": "10.1"
+        }
+      ]
+    },
+    {
+      "code": "11.2",
+      "title": "ROCKET DRAIN INSERTION – PLEURAL",
+      "mismatches": [
+        {
+          "page": 124,
+          "bodyCode": "10.2"
+        }
+      ]
+    },
+    {
+      "code": "11.3",
+      "title": "ROCKET DRAIN INSERTION – PERITONEAL",
+      "mismatches": [
+        {
+          "page": 125,
+          "bodyCode": "10.3"
+        }
+      ]
+    },
+    {
+      "code": "11.4",
+      "title": "TENCHKOFF PERITONEAL DIALYSIS CATHETER INSERTION",
+      "mismatches": [
+        {
+          "page": 126,
+          "bodyCode": "10.4"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "The app preserves source wording and page references rather than silently resolving source discrepancies.",
+    "Page 68 is included as an ancillary Onyx reference rather than as a procedure.",
+    "Page 127 is a blank template labelled X and is not included as a catalogue procedure."
+  ]
+}
